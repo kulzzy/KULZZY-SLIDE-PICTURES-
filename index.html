@@ -1,18 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
 
-<head>
+«»
 
-<meta charset="UTF-8">
-
-<meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
->
-
-<title>Kulzzy Celebrant Slider</title>
-
-<style>
+<title>Kulzzy Celebrant Slider</title><style>
 
 /* =========================================
    BASIC RESET
@@ -527,57 +519,37 @@ body {
 
 }
 
-</style>
-
-</head>
-
-
-<body>
-
-
-<!-- ======================================
+</style></head><body><!-- ======================================
      LOADING
-======================================= -->
-
-<div
+======================================= --><div
     class="loading"
     id="loading"
 >
     🎉 kulzzy radio services...
-</div>
-
-
-<!-- ======================================
+</div><!-- ======================================
      SLIDER
-======================================= -->
-
-<div
+======================================= --><div
     class="celebrant-slider"
     id="celebrantSlider"
+><div
+    id="slidesContainer"
+></div>
+
+
+<div
+    class="slider-dots"
+    id="sliderDots"
+></div>
+
+
+<div
+    class="swipe-hint"
+    id="swipeHint"
 >
-
-    <div
-        id="slidesContainer"
-    ></div>
-
-
-    <div
-        class="slider-dots"
-        id="sliderDots"
-    ></div>
-
-
-    <div
-        class="swipe-hint"
-        id="swipeHint"
-    >
-        ← Swipe to view →
-    </div>
-
+    ← Swipe to view →
 </div>
 
-
-<script type="module">
+</div><script type="module">
 
 
 /* =========================================
@@ -1554,6 +1526,24 @@ loadCelebrants();
 
 
 /* =========================================
+   AUTOMATIC SLIDING
+   CHANGE: ONE PICTURE EVERY 5 SECONDS
+========================================= */
+
+setInterval(
+
+    function() {
+
+        nextSlide();
+
+    },
+
+    5000
+
+);
+
+
+/* =========================================
    REFRESH EVERY 60 SECONDS
 ========================================= */
 
@@ -1569,9 +1559,4 @@ setInterval(
 
 );
 
-</script>
-
-
-</body>
-
-</html>
+</script></body></html>
